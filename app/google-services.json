@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "264951191182",
+    "project_id": "post8fadli",
+    "storage_bucket": "post8fadli.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:264951191182:android:5887789217aaea1fd11bdf",
+        "android_client_info": {
+          "package_name": "com.fadli.a396"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuzrig8M0hbZ1yF0SHQVmXm-rjp-Q04Dc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:264951191182:android:6f83c5838acc6a3dd11bdf",
+        "android_client_info": {
+          "package_name": "com.prims.post8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuzrig8M0hbZ1yF0SHQVmXm-rjp-Q04Dc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
